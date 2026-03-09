@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="./calculadora icone.png">
+    <title>Web Calculadora</title>
+</head>
+
+<body>
+    <div class="corpo">
+        <div class="div-tela">
+            <p class="resultado" id="tela"></p>
+        </div>
+        <table class="botoes">
+            <tr>
+                <td colspan="2"><button type="button" onclick="ac()" id="ac">AC</button></td>
+                <td><button type="button" onclick="c()" class="lat" id="c">C</button></td>
+                <td><button type="button" onclick="inserir('/')" class="lat" id="/">/</button></td>
+            </tr>
+
+            </tr>
+            <tr>
+                <td><button type="button" onclick="inserir('7')" id="7">7</button></td>
+                <td><button type="button" onclick="inserir('8')" id="8">8</button></td>
+                <td><button type="button" onclick="inserir('9')" id="9">9</button></td>
+                <td><button type="button" onclick="inserir('*')" class="lat" id="*">*</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" onclick="inserir('4')" id="4">4</button></td>
+                <td><button type="button" onclick="inserir('5')" id="5">5</button></td>
+                <td><button type="button" onclick="inserir('6')" id="6">6</button></td>
+                <td><button type="button" onclick="inserir('-')" class="lat" id="-">-</button></td>
+            </tr>
+            <tr>
+                <td><button type="button" onclick="inserir('1')">1</button></td>
+                <td><button type="button" onclick="inserir('2')">2</button></td>
+                <td><button type="button" onclick="inserir('3')">3</button></td>
+                <td><button type="button" onclick="inserir('+')" class="lat">+</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="button" onclick="inserir('0')">0</button></td>
+                <td><button type="button" onclick="inserir('.')">.</button></td>
+                <td ><button type="button" onclick="calcular()" class="lat">=</button></td>
+            </tr>
+        </table>
+    </div>
+    <script src="logica.js"></script>
+</body>
+
+</html>
